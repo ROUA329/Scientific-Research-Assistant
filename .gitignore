@@ -3,4 +3,5 @@ __pycache__/
 *.pyc
 .env
 data/pdfs/*.pdf
+data/processed/
 .vscode/
